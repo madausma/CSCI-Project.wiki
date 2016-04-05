@@ -1,7 +1,7 @@
 <h1>**Project Proposal**</h1>
 Project members: Samuel Donahue, Victor Matta, Marcus Madaus
 
-Group Name:  <body>ready</body>
+Group Name: "<body>ready</body>"
 
 Purpose: Educational. To provide an interactive website about the solar system including quizzes and a newsletter service which will provide the user with information. 
 
