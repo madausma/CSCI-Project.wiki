@@ -1,4 +1,4 @@
-_Welcome_ to the wiki for < body >ready< /body > (Samuel Donahue, Marcus Madaus, and Victor Matta)'s project for the CSCI1154 final.  
+_Welcome_ to the wiki for Samuel Donahue, Marcus Madaus, and Victor Matta's project for the CSCI1154 final.  
 
 [Click here to see the project proposal.](https://github.com/madausma/CSCI-Project/wiki/Project-Proposal-Outline)
 
