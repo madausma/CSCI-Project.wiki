@@ -24,12 +24,3 @@ ADMIN interface:
 * Will be hosted on cscilab.
 * Will be stored on GITHUB.
 * Everyone will do their part in the project and will not commit for others. 
-
-
-Preliminary Use Case Diagram
-
-x
-
-Possible sample homepage:
-
-x
